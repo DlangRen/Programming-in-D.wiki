@@ -1,3 +1,3 @@
 # Programming in D 简体中文 - 协作翻译
 
-中英标准词翻译对照：[TranslationNote](./TranslationNote.md)
+中英标准词翻译对照：[TranslationNote](./TranslationNote)
