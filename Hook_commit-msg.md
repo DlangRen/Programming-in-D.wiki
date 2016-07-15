@@ -17,7 +17,7 @@ regex="^Update [^ ]+ ~ ${commit_file}$"
 if [[ "${commit_message}" =~ ${regex} ]]; then
     exit 0
 fi
-echo -e "Commit messgae format error!\nAbort commit!"
+echo -e "Commit messgae format is incorrect!\nAbort commit!"
 exit 1
 ````
 
