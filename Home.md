@@ -4,4 +4,6 @@
 审核 PR 非快进合并方法：[Review](./Review)  
 推荐主项目采用非快进合并，个人项目接收审核 PR 时使用快进合并  
 
-[Commit 验证钩子](./Hook_commit-msg)
+---
+
+使用钩子来确保正确的提交信息格式和提交文件个数：[Commit 验证钩子](./Hook_commit-msg)
