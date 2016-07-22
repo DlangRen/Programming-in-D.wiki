@@ -14,7 +14,7 @@
     git merge review --ff-only
     ````
 
-    如果没有冲突即默认为快进合并。合并完成后即可删除 `review` 分支：
+    如果没有冲突即快进合并。合并完成后即可删除 `review` 分支：
 
     ````shell
     git branch -d review
