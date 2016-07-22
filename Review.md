@@ -11,7 +11,7 @@
 1. 进行合并：
 
     ````shell
-    git merge review
+    git merge review --ff-only
     ````
 
     如果没有冲突即默认为快进合并。合并完成后即可删除 `review` 分支：
